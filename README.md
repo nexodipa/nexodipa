@@ -1,31 +1,35 @@
 # Josué Puglla
 
-**Applied psychology, digital learning & automation** · Quito, Ecuador
+**Applied psychology · Interactive science education · Workflow automation**  
+Quito, Ecuador · English / Español
 
-I build tools that make complex information easier to explore, measure, and use. My work includes an interactive neuroscience atlas, a Python library for psychometric calculations, and workflow tools for small teams. I work in English and Spanish.
+[Jump to Spanish / Ir a español](#español) · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/)
 
-## Start here
+I build interactive tools for people who teach science, work with psychological measures, or need to replace scattered spreadsheets with a clearer workflow.
 
-| Project | What it demonstrates | Stack |
-|---|---|---|
-| [Atlas Encephali](https://github.com/nexodipa/atlas-encephali) | Interactive brain anatomy and endocrine physiology for teaching and self-study. Educational use only. | JavaScript, three.js |
-| [Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial) | A prototype for turning a workplace questionnaire into an aggregate report. Use synthetic data in demonstrations. Not an official tool. | TypeScript, React |
-| [psicometria](https://github.com/nexodipa/psicometria) | A Python library for reliability, measurement error, reliable change and effect sizes, with documented tests. | Python |
-| [VOLIA-CONTROL](https://github.com/nexodipa/volia-control) | Operations system for a medical-supplies company, used by a four-person team: quote builder, local OCR document audit, tender tracker, inventory, finance, automated alerts | TypeScript, React, Next.js, Cloudflare Workers and D1, Tesseract.js |
+## Featured work
 
-## Other work
+- **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali) | 3D neuroanatomy and endocrine physiology.** Explore structures and hormone feedback loops in the browser. Built for teaching and self-study, not clinical use. [Open the web atlas](https://nexodipa.github.io/atlas-encephali/) · [See the project on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533905813011177472/).
+- **[psicometria](https://github.com/nexodipa/psicometria) | Psychometrics in Python.** A dependency-free library for reliability, measurement error, reliable change, and effect sizes. [English quick start and example](https://github.com/nexodipa/psicometria/blob/main/README.en.md).
+- **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial) | Workplace questionnaire reporting.** A prototype that turns questionnaire responses into a group-level report. For demonstrations with synthetic data only; not an official assessment tool.
+- **[VOLIA Control](https://github.com/nexodipa/volia-control) | Medical-supplies operations.** A workflow system for quotes, tenders, inventory, document checks and alerts, built for a small team.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [SynthMind AI](https://github.com/nexodipa/synthmind-ai) | Prototype that analyzes dense documents with the Gemini API and returns structured concepts and a report | Python, FastAPI, Streamlit |
-| [PsicoCalc](https://github.com/nexodipa/psicocalc) | Psychometric score capture and calculation prototype (technical demonstration, not for clinical use) | TypeScript, React, Vitest |
-| [Nexo Digital Partners](https://github.com/nexodipa/nexo-digital-partners) | My studio: websites, small tools and automation for small businesses ([site](https://nexodipa.github.io/nexo-digital-partners/)) | HTML, CSS, JavaScript |
-| [Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio) | Language-learning brand for classical and ancient languages, site in 12 languages including right-to-left scripts | HTML, CSS, JavaScript |
+## Español
 
-## What I work with
+Convierto temas técnicos en herramientas que se pueden explorar, probar y usar. Me interesa especialmente cómo aprendemos ciencia y cómo hacemos más claro el trabajo con datos.
 
-Python · TypeScript · JavaScript · React · Next.js · FastAPI · SQL · Cloudflare Workers · GitHub Actions · Zapier · Google Apps Script · Gemini API · Claude and Claude Code
+- **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali):** [abre el atlas 3D](https://nexodipa.github.io/atlas-encephali/) para explorar neuroanatomía y fisiología endocrina. Recurso educativo, no clínico.
+- **[psicometria](https://github.com/nexodipa/psicometria):** biblioteca Python sin dependencias de ejecución para fiabilidad, error de medida, cambio fiable y tamaños del efecto.
+- **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial):** prototipo que transforma respuestas de un cuestionario laboral en un informe grupal. Para demos con datos ficticios; no es una herramienta oficial.
+- **[VOLIA Control](https://github.com/nexodipa/volia-control):** sistema para centralizar cotizaciones, licitaciones, inventario, revisión documental y alertas en un equipo de insumos médicos.
 
-## Contact
+## More projects / Más proyectos
 
-josuepug@gmail.com · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/)
+- [Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio): multilingual website for a classical-language learning project.
+- [PsicoCalc](https://github.com/nexodipa/psicocalc): psychometric score calculation prototype; not for clinical use.
+- [SynthMind AI](https://github.com/nexodipa/synthmind-ai): structured notes and reports from dense documents.
+- [Nexo Digital Partners](https://github.com/nexodipa/nexo-digital-partners): websites and workflow automation for small businesses.
+
+**Stack:** Python · TypeScript · JavaScript · React · Next.js · Three.js · SQL · Cloudflare
+
+**Contact / Contacto:** [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · josuepug@gmail.com
