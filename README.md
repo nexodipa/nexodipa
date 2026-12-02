@@ -1,18 +1,47 @@
 # Josué Puglla
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg">
+  <img alt="Portfolio banner with an abstract teal signal diagram" src="assets/profile-banner-light.svg" width="1060">
+</picture>
+
 **Applied psychology · Interactive science education · Workflow automation**  
 Quito, Ecuador · English / Español
 
-[Jump to Spanish / Ir a español](#español) · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/)
+[Projects](#featured-work) · [Ir a español](#español) · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/)
 
 I build interactive tools for people who teach science, work with psychological measures, or need to replace scattered spreadsheets with a clearer workflow.
 
 ## Featured work
 
-- **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali) | 3D neuroanatomy and endocrine physiology.** Explore structures and hormone feedback loops in the browser. Built for teaching and self-study, not clinical use. [Open the web atlas](https://nexodipa.github.io/atlas-encephali/) · [See the project on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533905813011177472/).
-- **[psicometria](https://github.com/nexodipa/psicometria) | Psychometrics in Python.** A dependency-free library for reliability, measurement error, reliable change, and effect sizes. [English quick start and example](https://github.com/nexodipa/psicometria/blob/main/README.en.md).
-- **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial) | Workplace questionnaire reporting.** A prototype that turns questionnaire responses into a group-level report. For demonstrations with synthetic data only; not an official assessment tool.
-- **[VOLIA Control](https://github.com/nexodipa/volia-control) | Medical-supplies operations.** A workflow system for quotes, tenders, inventory, document checks and alerts, built for a small team.
+### 01 · Atlas Encephali
+**Science education · 3D web atlas**
+
+Explore brain structures and hormone feedback loops in the browser. Built for teaching and self-study, not clinical use.
+
+[Open the web atlas](https://nexodipa.github.io/atlas-encephali/) · [Source code](https://github.com/nexodipa/atlas-encephali) · [Project story](https://www.linkedin.com/feed/update/urn:li:activity:7533905813011177472/)
+
+### 02 · psicometria
+**Psychometrics · Python library**
+
+Calculate reliability, measurement error, reliable change and effect sizes without runtime dependencies.
+
+[English quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md) · [Source code](https://github.com/nexodipa/psicometria)
+
+### 03 · Riesgo Psicosocial
+**Applied psychology · Reporting prototype**
+
+Turn workplace questionnaire responses into a group-level report. This independent prototype is for demonstrations with synthetic data only.
+
+[Overview and source code](https://github.com/nexodipa/riesgo-psicosocial#english-overview)
+
+### 04 · VOLIA Control
+**Operations · Medical supplies**
+
+A small-team workflow system for quotes, tenders, inventory, document checks and alerts.
+
+[Overview and source code](https://github.com/nexodipa/volia-control)
 
 ## Español
 
