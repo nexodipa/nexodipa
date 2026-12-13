@@ -41,7 +41,7 @@ Diseño herramientas para aprender ciencia, trabajar con medidas psicológicas y
 
 ## English
 
-I build interactive science lessons, psychometrics tools and workflow prototypes. Start with the [lightweight illustrated walkthrough in Spanish](https://nexodipa.github.io/atlas-encephali/lite/), [the 3D brain atlas](https://nexodipa.github.io/atlas-encephali/), the [English psychometrics quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md) the [cross-cultural adaptation page](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html), or the [English localization case](https://nexodipa.github.io/scriptorium-language-studio/en.html#localization-case). The project directory above separates browser experiences from source code and identifies prototypes. Educational projects do not replace professional assessment.
+I build interactive science lessons, psychometrics tools and workflow prototypes. Start with the [lightweight illustrated walkthrough in Spanish](https://nexodipa.github.io/atlas-encephali/lite/), [the 3D brain atlas](https://nexodipa.github.io/atlas-encephali/), the [English psychometrics quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md), the [cross-cultural adaptation page](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html), or the [English localization case](https://nexodipa.github.io/scriptorium-language-studio/en.html#localization-case). The project directory above separates browser experiences from source code and identifies prototypes. Educational projects do not replace professional assessment.
 
 **Herramientas / Stack:** Python · TypeScript · JavaScript · React · Next.js · Three.js · SQL · Cloudflare
 
