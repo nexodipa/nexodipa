@@ -32,6 +32,12 @@ I'm interested in remote opportunities in **process automation, procurement oper
 
 **Tools used across the portfolio:** Python · JavaScript · TypeScript · React · Next.js · Three.js · SQL · Cloudflare
 
+## Recent coursework / Formación reciente
+
+Completed courses (Udemy, December 2026) / Cursos completados (Udemy, diciembre de 2026): **Git & GitHub Bootcamp** · **Practical HTML5 Mastery Course** · **Java Network Programming (TCP/IP)** · **PowerPoint 365 for Beginners**.
+
+Course completion certificates / Certificados de finalización: [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/).
+
 ## Project index
 
 ### Automation, documentation and workflow tools
