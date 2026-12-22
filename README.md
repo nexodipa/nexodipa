@@ -1,4 +1,4 @@
-# Josué Puglla
+# Josué Puglla · Applied AI, Data & Scientific Education
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
@@ -6,43 +6,65 @@
   <img alt="Portfolio banner with an abstract teal signal diagram" src="assets/profile-banner-light.svg" width="1060">
 </picture>
 
-**Psicología aplicada · Educación científica interactiva · Automatización de procesos**  
-Quito, Ecuador · [English](#english) · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/)
+**Quito, Ecuador · Automation & Operations · Data Quality · Interactive Science**  
+[LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · [Español](#español) · [Project index](#project-index)
 
-Diseño herramientas para aprender ciencia, trabajar con medidas psicológicas y organizar procesos que antes vivían en varias hojas de cálculo. Para conocer mi trabajo, empieza por una de estas tres experiencias.
+I build practical tools that turn unstructured information into something people can review, use and learn from. My background combines university training in psychology, procurement and commercial-document review, and hands-on software projects.
 
-## Prueba primero
+I'm interested in remote opportunities in **process automation, procurement operations, data quality, applied AI and educational technology**. My portfolio focuses on demonstrable workflows, documented limitations and human review rather than unsupported performance claims.
 
-| Proyecto | Qué probar |
-|---|---|
-| **Psyche Lab** | [Abre una lección de psicometría](https://nexodipa.github.io/psyche-lab-sitio-web/psicometria.html): mueve el control de fiabilidad y observa qué pasa con el error de medida. [Código](https://github.com/nexodipa/psyche-lab-sitio-web) |
-| **Atlas Encephali** | [Empieza por el recorrido ligero](https://nexodipa.github.io/atlas-encephali/lite/) con dos esquemas y una pregunta, o abre el [atlas 3D](https://nexodipa.github.io/atlas-encephali/). [Código](https://github.com/nexodipa/atlas-encephali) |
-| **Nexo Digital Partners** | [Recorre el piloto para gimnasios](https://nexodipa.github.io/nexo-digital-partners/pilotos/gimnasios/): sigue una solicitud ficticia desde la consulta hasta la revisión por recepción. [Código](https://github.com/nexodipa/nexo-digital-partners) |
+## Featured work · Start here
 
-## Directorio de proyectos
+| Portfolio piece | What you can inspect | Explore |
+| --- | --- | --- |
+| **Nexo Catalog** · Data validation | Identify duplicate product SKUs and invalid CSV values; browser-based demonstration. | [Try the demo](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [Source & checks](https://github.com/nexodipa/nexo-digital-partners) |
+| **SynthMind AI** · Document analysis | Inspect a fictional example of structured extraction, concepts and gaps; compare conclusions with original text. | [Worked example](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md) · [Source](https://github.com/nexodipa/synthmind-ai) |
+| **Psyche Lab** · Scientific education | Explore a learning library with methods, psychology, neuroscience and an exercise on measurement reliability. | [University library](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html) · [Measurement exercise](https://nexodipa.github.io/psyche-lab-sitio-web/psicometria.html) · [Source](https://github.com/nexodipa/psyche-lab-sitio-web) |
+| **Atlas Encephali** · Interactive visualization | Learn neuroanatomy and endocrine physiology; start with an illustrated walkthrough or the 3D atlas. | [Lightweight walkthrough](https://nexodipa.github.io/atlas-encephali/lite/) · [3D atlas](https://nexodipa.github.io/atlas-encephali/) · [Source](https://github.com/nexodipa/atlas-encephali) |
+| **psicometria** · Reproducible calculations | Python library for reliability, measurement error, reliable change and effect sizes, with documented tests and example calculations. | [English quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md) · [Source](https://github.com/nexodipa/psicometria) |
 
-### Psicología y ciencia
+## How I work
 
-- **[Psyche Lab](https://github.com/nexodipa/psyche-lab-sitio-web):** [biblioteca universitaria](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html) con lecciones y ejercicios de métodos, neurociencia y psicometría.
-- **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali):** atlas 3D y módulo sobre regulación hormonal. [Versión ligera sin 3D](https://nexodipa.github.io/atlas-encephali/lite/).
-- **[psicometria](https://github.com/nexodipa/psicometria):** biblioteca Python para fiabilidad, error de medida y cambio fiable; incluye un ejemplo reproducible.
-- **[PsicoCalc](https://github.com/nexodipa/psicocalc):** demo de captura y cálculo de puntuaciones, con auditoría de alcance.
-- **[PsicoCalc Consulta](https://github.com/nexodipa/psicocalc-clinico):** prototipo separado para visualizar el seguimiento de puntuaciones; solo datos ficticios.
-- **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial):** demostración de un informe grupal a partir de respuestas ficticias; no es una herramienta oficial.
-- **[Adaptación transcultural](https://github.com/nexodipa/nexo-adaptacion-transcultural):** página sobre adaptación de instrumentos, con distinción entre adaptación, validación y derechos de uso. [Español](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/) · [English](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html).
+- **Operations and data:** clarify requirements, organize records, check data quality and keep decision-making reviewable.
+- **AI and automation:** prototype the workflow, make inputs/outputs explicit and validate results against examples.
+- **Research and learning:** translate complex concepts into visual, interactive and reproducible exercises.
+- **Documentation and QA:** explain the scope, steps to reproduce, assumptions and known limits.
 
-### Operaciones, lenguaje y software
+**Tools used across the portfolio:** Python · JavaScript · TypeScript · React · Next.js · Three.js · SQL · Cloudflare
 
-- **[Nexo Digital Partners](https://github.com/nexodipa/nexo-digital-partners):** pilotos de flujos de trabajo y herramientas para preparar requisitos y revisar catálogos.
-- **[VOLIA Control](https://github.com/nexodipa/volia-control):** caso de cotizaciones, inventario y revisión documental. La [vista pública](https://nexodipa.github.io/volia-control/) no da acceso al entorno operativo.
-- **[Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio):** sitio multilingüe de aprendizaje y [caso de localización](https://nexodipa.github.io/scriptorium-language-studio/traduccion.html#caso-localizacion).
-- **[SynthMind AI](https://github.com/nexodipa/synthmind-ai):** extracción y síntesis estructurada de documentos. [Ejemplo ficticio sin clave de API](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md).
-- **[ArcaFid](https://github.com/nexodipa/bot-de-trading):** laboratorio de interfaz para visualizar riesgo y supuestos de simulación; no es un servicio financiero.
+## Project index
 
-## English
+### Automation, documentation and workflow tools
 
-I build interactive science lessons, psychometrics tools and workflow prototypes. Start with the [lightweight illustrated walkthrough in Spanish](https://nexodipa.github.io/atlas-encephali/lite/), [the 3D brain atlas](https://nexodipa.github.io/atlas-encephali/), the [English psychometrics quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md), the [cross-cultural adaptation page](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html), or the [English localization case](https://nexodipa.github.io/scriptorium-language-studio/en.html#localization-case). The project directory above separates browser experiences from source code and identifies prototypes. Educational projects do not replace professional assessment.
+- **[Nexo Digital Partners](https://github.com/nexodipa/nexo-digital-partners)** — project briefs, catalogue checks and simulated intake workflows; [gym enquiry pilot](https://nexodipa.github.io/nexo-digital-partners/pilotos/gimnasios/) (fictional records, no real messages or bookings).
+- **[SynthMind AI](https://github.com/nexodipa/synthmind-ai)** — prototype for text-based PDF/TXT/Markdown review through a model; human verification remains necessary.
+- **[Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio)** — multilingual educational website and documentation/localization work. [Localization case](https://nexodipa.github.io/scriptorium-language-studio/traduccion.html#caso-localizacion).
+- **[Cross-cultural adaptation](https://github.com/nexodipa/nexo-adaptacion-transcultural)** — explains the distinctions between instrument adaptation, validation and rights of use.
 
-**Herramientas / Stack:** Python · TypeScript · JavaScript · React · Next.js · Three.js · SQL · Cloudflare
+### Psychology, neuroscience and measurement
+
+- **[Psyche Lab](https://github.com/nexodipa/psyche-lab-sitio-web)** — learning resources for university students.
+- **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali)** — browser-based neuroanatomy and endocrine physiology.
+- **[psicometria](https://github.com/nexodipa/psicometria)** — reproducible psychometric calculations in Python.
+- **[PsicoCalc](https://github.com/nexodipa/psicocalc)** and **[PsicoCalc Consulta](https://github.com/nexodipa/psicocalc-clinico)** — scoring and tracking prototypes; use synthetic data only.
+- **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial)** — group report prototype using fictional responses; not an official assessment tool.
+
+### Other technical explorations
+
+- **[ArcaFid](https://github.com/nexodipa/bot-de-trading)** — interface laboratory for visualizing risk and simulation assumptions; not a financial service.
+
+> **Portfolio scope:** the tools above are documented projects, demos or prototypes, not claims of deployed client systems. Psychology and medical-science resources are for education, not diagnosis or clinical decision-making. Workflows that use fictitious records are not designed for confidential operational or patient data. Consult each project's README for setup, limitations and reuse rights.
+
+---
+
+## Español
+
+**Automatización de procesos · Operaciones y calidad de datos · Educación científica interactiva**
+
+Combino mi formación universitaria en Psicología con la revisión de documentación comercial y el desarrollo de herramientas de software. Me interesa transformar información dispersa en flujos claros, datos revisables y recursos didácticos que se puedan explorar.
+
+Si buscas una muestra de trabajo, empieza por **[Nexo Catalog](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/)** para revisar un CSV de ejemplo, **[SynthMind AI](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md)** para ver un ejercicio de revisión documental, **[Psyche Lab](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html)** para educación universitaria o **[Atlas Encephali](https://nexodipa.github.io/atlas-encephali/lite/)** para visualización científica.
+
+Busco oportunidades remotas en automatización, operaciones, análisis y control de calidad de datos, IA aplicada y tecnología educativa. Los proyectos de salud y psicología son educativos, no herramientas de diagnóstico.
 
 **Contacto / Contact:** [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · [Correo](mailto:josuepug@gmail.com)
