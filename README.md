@@ -34,9 +34,14 @@ I'm interested in remote opportunities in **process automation, procurement oper
 
 ## Recent coursework / Formación reciente
 
-Completed courses (Udemy, December 2026) / Cursos completados (Udemy, diciembre de 2026): **Git & GitHub Bootcamp** · **Practical HTML5 Mastery Course** · **Java Network Programming (TCP/IP)** · **PowerPoint 365 for Beginners**.
+Selected completed coursework (Udemy, December 2026) / Selección de cursos completados (Udemy, diciembre de 2026):
 
-Course completion certificates / Certificados de finalización: [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/).
+- **Software development / Desarrollo:** Git & GitHub Bootcamp · HTML5 · Java fundamentals · React/Redux · Python/Flask · Web development.
+- **Scientific computing / Computación científica:** MATLAB fundamentals · Quantum Computing in Python using Qiskit.
+- **Networking and security / Redes y seguridad:** Java Network Programming (TCP/IP) · Introduction to Penetration Testing and Ethical Hacking.
+- **Productivity / Productividad:** Microsoft Word and PowerPoint 365 for Beginners.
+
+Course completion certificates (not independent professional licenses) / Certificados de finalización de cursos: [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/details/certifications/).
 
 ## Project index
 
