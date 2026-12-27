@@ -1,4 +1,4 @@
-# Josué Puglla · Applied AI, Data & Scientific Education
+# Josué Puglla | Procurement Operations, Data Quality & Automation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
@@ -6,14 +6,16 @@
   <img alt="Portfolio banner with an abstract teal signal diagram" src="assets/profile-banner-light.svg" width="1060">
 </picture>
 
-**Quito, Ecuador · Automation & Operations · Data Quality · Interactive Science**  
+**Quito, Ecuador · Procurement Operations · Excel/CSV Data Quality · Process Automation**  
 [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · [Español](#español) · [Project index](#project-index)
 
-I build practical tools that turn unstructured information into something people can review, use and learn from. My background combines university training in psychology, procurement and commercial-document review, and hands-on software projects.
+Since 2023 I have supported supplier documentation, quotations, inventory records and public procurement workflows in the medical supplies sector. I build and test practical tools that make these records easier to validate and review. My psychology studies inform my approach to research methods and scientific education.
 
 I'm interested in remote opportunities in **process automation, procurement operations, data quality, applied AI and educational technology**. My portfolio focuses on demonstrable workflows, documented limitations and human review rather than unsupported performance claims.
 
-## Featured work · Start here
+## Featured work | Start here
+
+**Recruiter walkthrough (2 minutes):** Open [Nexo Catalog Check](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/), load the fictional example, and review the results. It contains eight synthetic records: three valid, five flagged (duplicate SKUs, missing price, negative stock and formula-like text). Export the valid CSV and complete exception report. The original CSV is unchanged, and the demo is local-only, with no live ERP or client connection. [Validation rules and limits](https://github.com/nexodipa/nexo-digital-partners/blob/main/products/catalog-check/README.md).
 
 | Portfolio piece | What you can inspect | Explore |
 | --- | --- | --- |
@@ -70,9 +72,9 @@ Course completion certificates (not independent professional licenses) / Certifi
 
 ## Español
 
-**Automatización de procesos · Operaciones y calidad de datos · Educación científica interactiva**
+**Operaciones de compras · Calidad de datos · Automatización de procesos**
 
-Combino mi formación universitaria en Psicología con la revisión de documentación comercial y el desarrollo de herramientas de software. Me interesa transformar información dispersa en flujos claros, datos revisables y recursos didácticos que se puedan explorar.
+Desde 2023 apoyo procesos de compras, documentación de proveedores, cotizaciones e inventario en el sector de insumos médicos. Desarrollo herramientas para organizar y verificar datos. Mi formación universitaria en Psicología complementa mi enfoque de investigación y educación científica.
 
 Si buscas una muestra de trabajo, empieza por **[Nexo Catalog](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/)** para revisar un CSV de ejemplo, **[SynthMind AI](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md)** para ver un ejercicio de revisión documental, **[Psyche Lab](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html)** para educación universitaria o **[Atlas Encephali](https://nexodipa.github.io/atlas-encephali/lite/)** para visualización científica.
 
