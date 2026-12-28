@@ -13,17 +13,24 @@ Since 2023 I have supported supplier documentation, quotations, inventory record
 
 I'm interested in remote opportunities in **process automation, procurement operations, data quality, applied AI and educational technology**. My portfolio focuses on demonstrable workflows, documented limitations and human review rather than unsupported performance claims.
 
-## Featured work | Start here
+## Featured work | Try it in one minute
 
 **Recruiter walkthrough (2 minutes):** Open [Nexo Catalog Check](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/), load the fictional example, and review the results. It contains eight synthetic records: three valid, five flagged (duplicate SKUs, missing price, negative stock and formula-like text). Export the valid CSV and complete exception report. The original CSV is unchanged, and the demo is local-only, with no live ERP or client connection. [Validation rules and limits](https://github.com/nexodipa/nexo-digital-partners/blob/main/products/catalog-check/README.md).
 
 | Portfolio piece | What you can inspect | Explore |
 | --- | --- | --- |
 | **Nexo Catalog** · Data validation | Identify duplicate product SKUs and invalid CSV values; browser-based demonstration. | [Try the demo](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [Source & checks](https://github.com/nexodipa/nexo-digital-partners) |
-| **SynthMind AI** · Document analysis | Inspect a fictional example of structured extraction, concepts and gaps; compare conclusions with original text. | [Worked example](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md) · [Source](https://github.com/nexodipa/synthmind-ai) |
+| **SynthMind AI** · Document analysis | Inspect a fictional example of structured extraction, concepts and gaps; compare conclusions with original text. | [60-second no-key example (EN)](https://github.com/nexodipa/synthmind-ai/blob/main/examples/one-minute-review.md) · [Source](https://github.com/nexodipa/synthmind-ai) |
 | **Psyche Lab** · Scientific education | Explore a learning library with methods, psychology, neuroscience and an exercise on measurement reliability. | [University library](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html) · [Measurement exercise](https://nexodipa.github.io/psyche-lab-sitio-web/psicometria.html) · [Source](https://github.com/nexodipa/psyche-lab-sitio-web) |
-| **Atlas Encephali** · Interactive visualization | Learn neuroanatomy and endocrine physiology; start with an illustrated walkthrough or the 3D atlas. | [Lightweight walkthrough](https://nexodipa.github.io/atlas-encephali/lite/) · [3D atlas](https://nexodipa.github.io/atlas-encephali/) · [Source](https://github.com/nexodipa/atlas-encephali) |
+| **Atlas Encephali** · Interactive visualization | Learn neuroanatomy and endocrine physiology; start with an illustrated walkthrough or the 3D atlas. | [Lightweight walkthrough (ES, no WebGL)](https://nexodipa.github.io/atlas-encephali/lite/) · [3D atlas (WebGL)](https://nexodipa.github.io/atlas-encephali/) · [Source](https://github.com/nexodipa/atlas-encephali) |
+| **Scriptorium** · Ancient languages | Download an illustrated reference sheet of 24 Egyptian uniliteral signs in English or Spanish. | [Free sample (no email)](https://nexodipa.github.io/scriptorium-language-studio/shop.html#gratis) · [Source](https://github.com/nexodipa/scriptorium-language-studio) |
 | **psicometria** · Reproducible calculations | Python library for reliability, measurement error, reliable change and effect sizes, with documented tests and example calculations. | [English quick start](https://github.com/nexodipa/psicometria/blob/main/README.en.md) · [Source](https://github.com/nexodipa/psicometria) |
+
+## Visual learning samples
+
+[![Atlas Encephali: cortical depth and hormone feedback preview](https://raw.githubusercontent.com/nexodipa/atlas-encephali/main/docs/lite-preview.svg)](https://nexodipa.github.io/atlas-encephali/lite/)
+
+[**Explore the free Egyptian reference sheet →**](https://nexodipa.github.io/scriptorium-language-studio/shop.html#gratis)
 
 ## How I work
 
@@ -50,21 +57,16 @@ Course completion certificates (not independent professional licenses) / Certifi
 ### Automation, documentation and workflow tools
 
 - **[Nexo Digital Partners](https://github.com/nexodipa/nexo-digital-partners)** — project briefs, catalogue checks and simulated intake workflows; [gym enquiry pilot](https://nexodipa.github.io/nexo-digital-partners/pilotos/gimnasios/) (fictional records, no real messages or bookings).
-- **[SynthMind AI](https://github.com/nexodipa/synthmind-ai)** — prototype for text-based PDF/TXT/Markdown review through a model; human verification remains necessary.
-- **[Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio)** — multilingual educational website and documentation/localization work. [Localization case](https://nexodipa.github.io/scriptorium-language-studio/traduccion.html#caso-localizacion).
-- **[Cross-cultural adaptation](https://github.com/nexodipa/nexo-adaptacion-transcultural)** — explains the distinctions between instrument adaptation, validation and rights of use.
+- **[SynthMind AI](https://github.com/nexodipa/synthmind-ai)** — prototype for text-based PDF/TXT/Markdown review through a model; [fictional English walkthrough](https://github.com/nexodipa/synthmind-ai/blob/main/examples/one-minute-review.md). Human verification remains necessary.
+- **[Scriptorium Language Studio](https://github.com/nexodipa/scriptorium-language-studio)** — multilingual educational website and documentation/localization work. [Free Egyptian sample](https://nexodipa.github.io/scriptorium-language-studio/shop.html#gratis) · [Localization case](https://nexodipa.github.io/scriptorium-language-studio/traduccion.html#caso-localizacion).
+- **[Cross-cultural adaptation](https://github.com/nexodipa/nexo-adaptacion-transcultural)** — explains the distinctions between instrument adaptation, validation and rights of use; [English methodology](https://nexodipa.github.io/nexo-digital-partners/servicios/adaptacion-transcultural/index.en.html).
 
 ### Psychology, neuroscience and measurement
 
 - **[Psyche Lab](https://github.com/nexodipa/psyche-lab-sitio-web)** — learning resources for university students.
 - **[Atlas Encephali](https://github.com/nexodipa/atlas-encephali)** — browser-based neuroanatomy and endocrine physiology.
 - **[psicometria](https://github.com/nexodipa/psicometria)** — reproducible psychometric calculations in Python.
-- **[PsicoCalc](https://github.com/nexodipa/psicocalc)** and **[PsicoCalc Consulta](https://github.com/nexodipa/psicocalc-clinico)** — scoring and tracking prototypes; use synthetic data only.
 - **[Riesgo Psicosocial](https://github.com/nexodipa/riesgo-psicosocial)** — group report prototype using fictional responses; not an official assessment tool.
-
-### Other technical explorations
-
-- **[ArcaFid](https://github.com/nexodipa/bot-de-trading)** — interface laboratory for visualizing risk and simulation assumptions; not a financial service.
 
 > **Portfolio scope:** the tools above are documented projects, demos or prototypes, not claims of deployed client systems. Psychology and medical-science resources are for education, not diagnosis or clinical decision-making. Workflows that use fictitious records are not designed for confidential operational or patient data. Consult each project's README for setup, limitations and reuse rights.
 
@@ -76,7 +78,7 @@ Course completion certificates (not independent professional licenses) / Certifi
 
 Desde 2023 apoyo procesos de compras, documentación de proveedores, cotizaciones e inventario en el sector de insumos médicos. Desarrollo herramientas para organizar y verificar datos. Mi formación universitaria en Psicología complementa mi enfoque de investigación y educación científica.
 
-Si buscas una muestra de trabajo, empieza por **[Nexo Catalog](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/)** para revisar un CSV de ejemplo, **[SynthMind AI](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md)** para ver un ejercicio de revisión documental, **[Psyche Lab](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html)** para educación universitaria o **[Atlas Encephali](https://nexodipa.github.io/atlas-encephali/lite/)** para visualización científica.
+Si buscas una muestra de trabajo, empieza por **[Nexo Catalog](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/)** para revisar un CSV de ejemplo, **[SynthMind AI](https://github.com/nexodipa/synthmind-ai/blob/main/examples/revision-ficticia.md)** para ver un ejercicio de revisión documental, **[Psyche Lab](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html)** para educación universitaria o **[Atlas Encephali](https://nexodipa.github.io/atlas-encephali/lite/)** para visualización científica o **[Scriptorium](https://nexodipa.github.io/scriptorium-language-studio/shop.html#gratis)** para descargar una hoja de referencia gratuita de escritura egipcia.
 
 Busco oportunidades remotas en automatización, operaciones, análisis y control de calidad de datos, IA aplicada y tecnología educativa. Los proyectos de salud y psicología son educativos, no herramientas de diagnóstico.
 
