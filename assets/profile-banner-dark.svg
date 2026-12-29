@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="280" viewBox="0 0 1060 280" role="img" aria-labelledby="title desc">
 <title id="title">Josué Puglla</title>
-<desc id="desc">Editorial banner with a teal signal diagram. Applied psychology, interactive science education, and workflow automation.</desc>
+<desc id="desc">Editorial banner with a teal signal diagram. Procurement operations, data quality, and workflow automation.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111c2a"/><stop offset="1" stop-color="#132d39"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#31505d" stroke-width="1"/></pattern>
@@ -20,8 +20,8 @@
 <text x="53" y="67" fill="#82dfcc" font-size="19" font-weight="700" letter-spacing="2.4">SELECTED WORK / PROYECTOS</text>
 <text x="49" y="143" fill="#eff7fa" font-size="73" font-weight="700" letter-spacing="-3">Josué Puglla</text>
 <path d="M53 169H590" stroke="#31505d" stroke-width="1.4"/>
-<text x="53" y="201" fill="#b6ced7" font-size="23" font-weight="500">Applied psychology · Interactive science education</text>
-<text x="53" y="230" fill="#b6ced7" font-size="23" font-weight="500">Workflow automation</text>
+<text x="53" y="201" fill="#b6ced7" font-size="23" font-weight="500">Procurement operations · Data quality</text>
+<text x="53" y="230" fill="#b6ced7" font-size="23" font-weight="500">Workflow automation · Applied AI</text>
 </g>
-<text x="663" y="222" fill="#b6ced7" font-family="monospace" font-size="12" letter-spacing="1.1">SCIENCE · LEARNING · SYSTEMS</text>
+<text x="663" y="222" fill="#b6ced7" font-family="monospace" font-size="12" letter-spacing="1.1">OPERATIONS · DATA · SYSTEMS</text>
 </svg>
