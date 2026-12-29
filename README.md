@@ -7,7 +7,7 @@
 </picture>
 
 **Quito, Ecuador · Procurement Operations · Excel/CSV Data Quality · Process Automation**  
-[LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · [Español](#español) · [Project index](#project-index)
+[2-minute catalog demo](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [60-second document review](https://github.com/nexodipa/synthmind-ai/blob/main/examples/one-minute-review.md) · [LinkedIn](https://www.linkedin.com/in/josue-puglla-5baab1191/) · [Email](mailto:josuepug@gmail.com) · [Español](#español) · [Project index](#project-index)
 
 Since 2023 I have supported supplier documentation, quotations, inventory records and public procurement workflows in the medical supplies sector. I build and test practical tools that make these records easier to validate and review. My psychology studies inform my approach to research methods and scientific education.
 
